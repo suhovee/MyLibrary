@@ -1,0 +1,13 @@
+# Настройки PyCharm
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# База данных
+*.db".idea/"
+".idea/" 
